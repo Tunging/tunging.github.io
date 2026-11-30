@@ -1,9 +1,9 @@
 ---
 layout: post
 title: AI编程工作流（cindy/t3 code)
-categories: [cate1, cate2]
-description: some word here
-keywords: keyword1, keyword2
+categories: [AI]
+description: AI 编程工作流
+keywords: AI编程
 ---
 
 我的全自动 AI 编程工作流：配置步骤与完整 Prompt（Cindy / T3 Code）
