@@ -1,3 +1,11 @@
+---
+layout: post
+title: AI编程工作流（cindy/t3 code)
+categories: [cate1, cate2]
+description: some word here
+keywords: keyword1, keyword2
+---
+
 我的全自动 AI 编程工作流：配置步骤与完整 Prompt（Cindy / T3 Code）
 很多人问我，能否分享我的工作流，我稍微整理了一下，并不是啥特别复杂的玩意儿。整个流程可以分成三步，定稿你的PRD和技术文档，配置好你所有的环境以及CI，然后，自动开始开发。在正式启动开发之后，AI会自动拆解任务，写代码，审查，e2e测试，提交。作为一个人类，你只需要在最后进行验收。
 一、准备需求文档（PRD.md）
