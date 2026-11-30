@@ -18,14 +18,14 @@ mathjax: true
 ### 超链接
 
 ```
-[靠谱-ing](https://tunging.github.io)
+[靠谱-ing](https://blogs.dvwwork.xyz)
 
-<https://tunging.github.io>
+<https://blogs.dvwwork.xyz>
 ```
 
-[靠谱-ing](https://tunging.github.io)  
+[靠谱-ing](https://blogs.dvwwork.xyz)  
 
-<https://tunging.github.io>
+<https://blogs.dvwwork.xyz>
 
 ### 列表
 

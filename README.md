@@ -1,6 +1,6 @@
 # 码志
 
-我的个人博客：<https://tunging.github.io>，欢迎 Star 和 Fork。
+我的个人博客：<https://blogs.dvwwork.xyz>，欢迎 Star 和 Fork。
 
 ## 概览
 
@@ -16,9 +16,9 @@
 
 ## 效果预览
 
-**[在线预览 &rarr;](https://tunging.github.io)**
+**[在线预览 &rarr;](https://blogs.dvwwork.xyz)**
 
-![screenshot home](https://tunging.github.io/assets/images/screenshots/home.png)
+![screenshot home](https://blogs.dvwwork.xyz/assets/images/screenshots/home.png)
 
 ## Fork 指南
 
