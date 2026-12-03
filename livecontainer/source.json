@@ -44,19 +44,19 @@
    "headerURL": "https://blogs.dvwwork.xyz/livecontainer/icon-carwithin-512.png",
    "tintColor": "#0A84FF",
    "category": "utilities",
-   "size": 4480377,
+   "size": 4481591,
    "version": "1.0.9",
-   "versionDate": "2026-12-03T16:56:09Z",
-   "versionDescription": "预设方案列表里加了「恢复默认」：一次清空当前全部绑定并关闭「音量键当方向键」，带二次确认；已保存的预设不会被删，随时可以再套用。其余同 29（预设一键套用、按键抓包、音量重钉、掉网不停 CarPlay）。",
-   "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-30-sideload.ipa",
+   "versionDate": "2026-12-03T23:49:56Z",
+   "versionDescription": "「恢复默认」移进预设方案列表，作为固定第一项：一条红字，右侧显示「当前已是默认 / 清空当前绑定」，点它会二次确认后清空全部绑定并关闭「音量键当方向键」；已保存的预设不受影响。列表顺序：恢复默认 → 各预设（点一行套用、左滑删除、生效打勾）→ 保存当前绑定为预设。",
+   "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-31-sideload.ipa",
    "versions": [
     {
      "version": "1.0.9",
-     "buildVersion": "30",
-     "date": "2026-12-03T16:56:09Z",
-     "size": 4480377,
-     "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-30-sideload.ipa",
-     "localizedDescription": "预设方案列表里加了「恢复默认」：一次清空当前全部绑定并关闭「音量键当方向键」，带二次确认；已保存的预设不会被删，随时可以再套用。其余同 29（预设一键套用、按键抓包、音量重钉、掉网不停 CarPlay）。"
+     "buildVersion": "31",
+     "date": "2026-12-03T23:49:56Z",
+     "size": 4481591,
+     "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-31-sideload.ipa",
+     "localizedDescription": "「恢复默认」移进预设方案列表，作为固定第一项：一条红字，右侧显示「当前已是默认 / 清空当前绑定」，点它会二次确认后清空全部绑定并关闭「音量键当方向键」；已保存的预设不受影响。列表顺序：恢复默认 → 各预设（点一行套用、左滑删除、生效打勾）→ 保存当前绑定为预设。"
     }
    ]
   }
