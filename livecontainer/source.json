@@ -44,19 +44,19 @@
    "headerURL": "https://blogs.dvwwork.xyz/livecontainer/icon-carwithin-512.png",
    "tintColor": "#0A84FF",
    "category": "utilities",
-   "size": 4430669,
-   "version": "1.0.8",
-   "versionDate": "2026-12-03T13:44:45Z",
-   "versionDescription": "诊断构建（build 25）：① 全 App 只保留一个静音播放——后台保活把音频会话让给按键抓包，抓包自己盯播放是否被停并自动重新抢占 Now Playing（日志会写第几次）。② 新增「音量键当方向键」：把车把 ▲▼ 的音量变化重钉回 50% 后当按键用，默认 ▲=上一项、▼=下一项，可在按键测试页改动作。开关在 设置 → 按键抓包 → 音量键。",
-   "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.8-25-sideload.ipa",
+   "size": 4465802,
+   "version": "1.0.9",
+   "versionDate": "2026-12-03T16:25:47Z",
+   "versionDescription": "1.0.9（build 28）：基于上游 70c0ed5（安卓 1.0.9）重做，保留上游多品牌仪表自动启动（春风 5/6.2 寸、极核、九号、台铃 4.3 寸、首驱 4.3 寸）。本分支带按键抓包与音量重钉：◀▶★ 走蓝牙 AVRCP、▲▼ 重钉后当方向键，共 5 个可用键；掉网只停视频不停 CarPlay，Wi-Fi 回来自动续。",
+   "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-28-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.8",
-     "buildVersion": "25",
-     "date": "2026-12-03T13:44:45Z",
-     "size": 4430669,
-     "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.8-25-sideload.ipa",
-     "localizedDescription": "诊断构建（build 25）：① 全 App 只保留一个静音播放——后台保活把音频会话让给按键抓包，抓包自己盯播放是否被停并自动重新抢占 Now Playing（日志会写第几次）。② 新增「音量键当方向键」：把车把 ▲▼ 的音量变化重钉回 50% 后当按键用，默认 ▲=上一项、▼=下一项，可在按键测试页改动作。开关在 设置 → 按键抓包 → 音量键。"
+     "version": "1.0.9",
+     "buildVersion": "28",
+     "date": "2026-12-03T16:25:47Z",
+     "size": 4465802,
+     "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-28-sideload.ipa",
+     "localizedDescription": "1.0.9（build 28）：基于上游 70c0ed5（安卓 1.0.9）重做，保留上游多品牌仪表自动启动（春风 5/6.2 寸、极核、九号、台铃 4.3 寸、首驱 4.3 寸）。本分支带按键抓包与音量重钉：◀▶★ 走蓝牙 AVRCP、▲▼ 重钉后当方向键，共 5 个可用键；掉网只停视频不停 CarPlay，Wi-Fi 回来自动续。"
     }
    ]
   }
