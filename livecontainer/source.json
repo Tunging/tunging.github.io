@@ -1,0 +1,65 @@
+{
+ "name": "Cindy 构建",
+ "identifier": "com.cindy.cherrypicard.source",
+ "subtitle": "本地构建的自用 App",
+ "description": "由 Cindy 在开发机上构建并托管的安装源。",
+ "iconURL": "https://blogs.dvwwork.xyz/livecontainer/icon-512.png",
+ "headerURL": "https://blogs.dvwwork.xyz/livecontainer/icon-512.png",
+ "tintColor": "#1B7F3B",
+ "website": "https://blogs.dvwwork.xyz/livecontainer/",
+ "apps": [
+  {
+   "name": "照片清理",
+   "bundleIdentifier": "com.cherrypicard.app",
+   "developerName": "Cindy Build",
+   "subtitle": "iPhone 照片分拣",
+   "localizedDescription": "把相册里积压的照片用划卡片的方式几分钟分拣完：右滑保留、左滑删除。免费版不限删除张数，付费只在算法能力上（相似检测、AI 选优、质量检测、视频/截图瘦身、报告导出）。过期截图识别与人物/宠物保护名单免费。所有分析在本机完成，照片不上传。",
+   "iconURL": "https://blogs.dvwwork.xyz/livecontainer/icon-512.png",
+   "tintColor": "#1B7F3B",
+   "category": "photography",
+   "size": 2693513,
+   "version": "0.1.0",
+   "versionDate": "2026-12-03T10:30:00Z",
+   "versionDescription": "视频页甩动丝滑专项（抽帧并发 8→2 路、甩动中暂停抽帧、停手 150ms 补图、时长预计算）；视频播放页支持静音切换、上下滑动切换相邻视频（边界不循环、相邻预加载不黑屏）；单视频压缩按钮改为常显（不可压缩时置灰并写明原因，大视频保留推荐角标）；分拣页照片改回完整显示（适应屏幕宽度 + 黑底，不再裁切上下）。构建号 11。",
+   "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CherryPicard-0.1.0-11-sideload.ipa",
+   "versions": [
+    {
+     "version": "0.1.0",
+     "buildVersion": "11",
+     "date": "2026-12-03T10:30:00Z",
+     "size": 2693513,
+     "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CherryPicard-0.1.0-11-sideload.ipa",
+     "localizedDescription": "视频页甩动丝滑专项（抽帧并发 8→2 路、甩动中暂停抽帧、停手 150ms 补图、时长预计算）；视频播放页支持静音切换、上下滑动切换相邻视频（边界不循环、相邻预加载不黑屏）；单视频压缩按钮改为常显（不可压缩时置灰并写明原因，大视频保留推荐角标）；分拣页照片改回完整显示（适应屏幕宽度 + 黑底，不再裁切上下）。构建号 11。"
+    }
+   ],
+   "headerURL": "https://blogs.dvwwork.xyz/livecontainer/icon-512.png"
+  },
+  {
+   "name": "CarWithin",
+   "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+   "developerName": "Cindy Build",
+   "subtitle": "把 iPhone 的 CarPlay 投到摩托车仪表",
+   "localizedDescription": "iPhone 本机 CarPlay 投屏到摩托车/车机仪表：春风 MotoPlay、CarLife、九号、台铃、凯越等。含按键抓包诊断版，用于确认车把按键走的是蓝牙 AVRCP、车机 HID 还是车机协议。",
+   "iconURL": "https://blogs.dvwwork.xyz/livecontainer/icon-carwithin-512.png",
+   "headerURL": "https://blogs.dvwwork.xyz/livecontainer/icon-carwithin-512.png",
+   "tintColor": "#0A84FF",
+   "category": "utilities",
+   "size": 4430669,
+   "version": "1.0.8",
+   "versionDate": "2026-12-03T13:44:45Z",
+   "versionDescription": "诊断构建（build 25）：① 全 App 只保留一个静音播放——后台保活把音频会话让给按键抓包，抓包自己盯播放是否被停并自动重新抢占 Now Playing（日志会写第几次）。② 新增「音量键当方向键」：把车把 ▲▼ 的音量变化重钉回 50% 后当按键用，默认 ▲=上一项、▼=下一项，可在按键测试页改动作。开关在 设置 → 按键抓包 → 音量键。",
+   "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.8-25-sideload.ipa",
+   "versions": [
+    {
+     "version": "1.0.8",
+     "buildVersion": "25",
+     "date": "2026-12-03T13:44:45Z",
+     "size": 4430669,
+     "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.8-25-sideload.ipa",
+     "localizedDescription": "诊断构建（build 25）：① 全 App 只保留一个静音播放——后台保活把音频会话让给按键抓包，抓包自己盯播放是否被停并自动重新抢占 Now Playing（日志会写第几次）。② 新增「音量键当方向键」：把车把 ▲▼ 的音量变化重钉回 50% 后当按键用，默认 ▲=上一项、▼=下一项，可在按键测试页改动作。开关在 设置 → 按键抓包 → 音量键。"
+    }
+   ]
+  }
+ ],
+ "news": []
+}
