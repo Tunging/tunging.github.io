@@ -44,19 +44,19 @@
    "headerURL": "https://blogs.dvwwork.xyz/livecontainer/icon-carwithin-512.png",
    "tintColor": "#0A84FF",
    "category": "utilities",
-   "size": 4465802,
+   "size": 4478880,
    "version": "1.0.9",
-   "versionDate": "2026-12-03T16:25:47Z",
-   "versionDescription": "1.0.9（build 28）：基于上游 70c0ed5（安卓 1.0.9）重做，保留上游多品牌仪表自动启动（春风 5/6.2 寸、极核、九号、台铃 4.3 寸、首驱 4.3 寸）。本分支带按键抓包与音量重钉：◀▶★ 走蓝牙 AVRCP、▲▼ 重钉后当方向键，共 5 个可用键；掉网只停视频不停 CarPlay，Wi-Fi 回来自动续。",
-   "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-28-sideload.ipa",
+   "versionDate": "2026-12-03T16:41:54Z",
+   "versionDescription": "按键方案可以存成预设了。设置 → 按键测试 → 预设方案：一行一个方案，点一行立刻套用（含「音量键当方向键」开关），左滑删除，当前生效的打勾；「保存当前绑定为预设…」把现有绑定存成新方案，同名覆盖。首次启动预置一套实测方案：◀ 返回 · ▶ 主页 · ★ 选择 · ▲ 上一项 · ▼ 下一项。其余同 28：上游 1.0.9 重构 + 按键抓包 + 音量重钉 + 掉网不停 CarPlay。",
+   "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-29-sideload.ipa",
    "versions": [
     {
      "version": "1.0.9",
-     "buildVersion": "28",
-     "date": "2026-12-03T16:25:47Z",
-     "size": 4465802,
-     "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-28-sideload.ipa",
-     "localizedDescription": "1.0.9（build 28）：基于上游 70c0ed5（安卓 1.0.9）重做，保留上游多品牌仪表自动启动（春风 5/6.2 寸、极核、九号、台铃 4.3 寸、首驱 4.3 寸）。本分支带按键抓包与音量重钉：◀▶★ 走蓝牙 AVRCP、▲▼ 重钉后当方向键，共 5 个可用键；掉网只停视频不停 CarPlay，Wi-Fi 回来自动续。"
+     "buildVersion": "29",
+     "date": "2026-12-03T16:41:54Z",
+     "size": 4478880,
+     "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-29-sideload.ipa",
+     "localizedDescription": "按键方案可以存成预设了。设置 → 按键测试 → 预设方案：一行一个方案，点一行立刻套用（含「音量键当方向键」开关），左滑删除，当前生效的打勾；「保存当前绑定为预设…」把现有绑定存成新方案，同名覆盖。首次启动预置一套实测方案：◀ 返回 · ▶ 主页 · ★ 选择 · ▲ 上一项 · ▼ 下一项。其余同 28：上游 1.0.9 重构 + 按键抓包 + 音量重钉 + 掉网不停 CarPlay。"
     }
    ]
   }
