@@ -18,13 +18,13 @@
    "tintColor": "#1B7F3B",
    "category": "photography",
    "size": 2693513,
-   "version": "0.1.0",
+   "version": "0.1.0.11",
    "versionDate": "2026-12-03T10:30:00Z",
    "versionDescription": "视频页甩动丝滑专项（抽帧并发 8→2 路、甩动中暂停抽帧、停手 150ms 补图、时长预计算）；视频播放页支持静音切换、上下滑动切换相邻视频（边界不循环、相邻预加载不黑屏）；单视频压缩按钮改为常显（不可压缩时置灰并写明原因，大视频保留推荐角标）；分拣页照片改回完整显示（适应屏幕宽度 + 黑底，不再裁切上下）。构建号 11。",
    "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CherryPicard-0.1.0-11-sideload.ipa",
    "versions": [
     {
-     "version": "0.1.0",
+     "version": "0.1.0.11",
      "buildVersion": "11",
      "date": "2026-12-03T10:30:00Z",
      "size": 2693513,
