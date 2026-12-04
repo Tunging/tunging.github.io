@@ -45,13 +45,13 @@
    "tintColor": "#0A84FF",
    "category": "utilities",
    "size": 4496022,
-   "version": "1.0.9",
+   "version": "1.0.9.34",
    "versionDate": "2026-12-04T08:57:40Z",
    "versionDescription": "支持组合键：同一个键可以分别绑「单击」和「双击」。绑定按钮的菜单分成两组，各含 10 个动作 + 取消绑定；行副标题会显示「· 双击 X」。只有绑了双击的键才会等 0.28 秒窗口再提交单击（避免单双击连发两个动作），没绑双击的键零延迟。预设会连双击一起存，「恢复默认」一起清。",
    "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-34-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.9",
+     "version": "1.0.9.34",
      "buildVersion": "34",
      "date": "2026-12-04T08:57:40Z",
      "size": 4496022,
