@@ -45,13 +45,13 @@
    "tintColor": "#0A84FF",
    "category": "utilities",
    "size": 4486192,
-   "version": "1.0.9",
+   "version": "1.0.9.33",
    "versionDate": "2026-12-04T00:03:14Z",
    "versionDescription": "① 每个键现在绑的是什么：套用预设后，方案里的键会先列出来——哪怕本次还没按过。实心勾 = 本次已收到，空心圈 + 副标题「本次没收到 · 来自预设」= 还没按过；顶部还有一行「当前绑定 N 个键 · 本次已收到 M 个」。② 自己的方案可以调整：套用后改了绑定，「预设方案」里会多出「更新「X」为当前绑定」；另有「重命名「X」…」只改名不动绑定。",
    "downloadURL": "https://blogs.dvwwork.xyz/livecontainer/CarWithin-1.0.9-33-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.9",
+     "version": "1.0.9.33",
      "buildVersion": "33",
      "date": "2026-12-04T00:03:14Z",
      "size": 4486192,
