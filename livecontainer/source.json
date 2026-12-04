@@ -44,19 +44,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-carwithin-512.png",
    "tintColor": "#0A84FF",
    "category": "utilities",
-   "size": 4502729,
-   "version": "1.0.9.37",
-   "versionDate": "2026-12-04T12:24:23Z",
-   "versionDescription": "A 未绑定的 ◀ ▶ ★ 照常切歌：没配导航动作的 AVRCP 键会透传成播放/上一曲/下一曲，不再静默吞掉；开关在「每个动作绑在哪个键上」顶部，默认开。B 内置方案变成两个：「5 键（导航优先）」和「导航 + 双击音乐」（单击导航、双击切歌），另外有「补回内置方案」把删掉的加回来。C 「按键抓包」页新增「暂停接管，交还音乐（本次投屏）」：一键释放 Now Playing，音乐立刻恢复，下次启动投屏自动重新接管。",
-   "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-37-sideload.ipa",
+   "size": 4508003,
+   "version": "1.0.9.38",
+   "versionDate": "2026-12-04T13:29:00Z",
+   "versionDescription": "修掉一个能把 App 刷死的自激回环：接管「正在播放」期间把 AVRCP 键透传成媒体键，iOS 会把这条命令投回本机自己，于是每 33ms 自己触发自己一次、几十秒后四路并行刷日志，界面卡死、音乐被连点。现在接管期间不再向音乐透传（日志会说明），并加了媒体键回环识别与每键每秒上限；日志面板改成合并刷新。另：接管期间锁屏/控制中心/车机的「正在播放」卡片改显示「按键接管中」，不再冒用 App 名。",
+   "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-38-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.9.37",
-     "buildVersion": "37",
-     "date": "2026-12-04T12:24:23Z",
-     "size": 4502729,
-     "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-37-sideload.ipa",
-     "localizedDescription": "A 未绑定的 ◀ ▶ ★ 照常切歌：没配导航动作的 AVRCP 键会透传成播放/上一曲/下一曲，不再静默吞掉；开关在「每个动作绑在哪个键上」顶部，默认开。B 内置方案变成两个：「5 键（导航优先）」和「导航 + 双击音乐」（单击导航、双击切歌），另外有「补回内置方案」把删掉的加回来。C 「按键抓包」页新增「暂停接管，交还音乐（本次投屏）」：一键释放 Now Playing，音乐立刻恢复，下次启动投屏自动重新接管。"
+     "version": "1.0.9.38",
+     "buildVersion": "38",
+     "date": "2026-12-04T13:29:00Z",
+     "size": 4508003,
+     "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-38-sideload.ipa",
+     "localizedDescription": "修掉一个能把 App 刷死的自激回环：接管「正在播放」期间把 AVRCP 键透传成媒体键，iOS 会把这条命令投回本机自己，于是每 33ms 自己触发自己一次、几十秒后四路并行刷日志，界面卡死、音乐被连点。现在接管期间不再向音乐透传（日志会说明），并加了媒体键回环识别与每键每秒上限；日志面板改成合并刷新。另：接管期间锁屏/控制中心/车机的「正在播放」卡片改显示「按键接管中」，不再冒用 App 名。"
     }
    ]
   }
