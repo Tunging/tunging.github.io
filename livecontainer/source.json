@@ -17,19 +17,19 @@
    "iconURL": "https://carwithin-source.pages.dev/icon-512.png",
    "tintColor": "#1B7F3B",
    "category": "photography",
-   "size": 2693513,
-   "version": "0.1.0.11",
-   "versionDate": "2026-12-03T10:30:00Z",
-   "versionDescription": "视频页甩动丝滑专项（抽帧并发 8→2 路、甩动中暂停抽帧、停手 150ms 补图、时长预计算）；视频播放页支持静音切换、上下滑动切换相邻视频（边界不循环、相邻预加载不黑屏）；单视频压缩按钮改为常显（不可压缩时置灰并写明原因，大视频保留推荐角标）；分拣页照片改回完整显示（适应屏幕宽度 + 黑底，不再裁切上下）。构建号 11。",
-   "downloadURL": "https://carwithin-source.pages.dev/CherryPicard-0.1.0-11-sideload.ipa",
+   "size": 2703623,
+   "version": "0.1.0.14",
+   "versionDate": "2026-12-05T06:30:00Z",
+   "versionDescription": "分拣页改全屏照片形态：照片铺满整个可用区域（完整显示不裁切、黑底连贯），取消卡片堆叠与下一项预览边；顶栏与底部判断按钮改为半透明浮层 + 渐变遮罩；切换动画从 0.3s 放缓为 0.5s 弹簧（减弱动态效果时直接切换）。构建号 14。",
+   "downloadURL": "https://carwithin-source.pages.dev/CherryPicard-0.1.0-14-sideload.ipa",
    "versions": [
     {
-     "version": "0.1.0.11",
-     "buildVersion": "11",
-     "date": "2026-12-03T10:30:00Z",
-     "size": 2693513,
-     "downloadURL": "https://carwithin-source.pages.dev/CherryPicard-0.1.0-11-sideload.ipa",
-     "localizedDescription": "视频页甩动丝滑专项（抽帧并发 8→2 路、甩动中暂停抽帧、停手 150ms 补图、时长预计算）；视频播放页支持静音切换、上下滑动切换相邻视频（边界不循环、相邻预加载不黑屏）；单视频压缩按钮改为常显（不可压缩时置灰并写明原因，大视频保留推荐角标）；分拣页照片改回完整显示（适应屏幕宽度 + 黑底，不再裁切上下）。构建号 11。"
+     "version": "0.1.0.14",
+     "buildVersion": "14",
+     "date": "2026-12-05T06:30:00Z",
+     "size": 2703623,
+     "downloadURL": "https://carwithin-source.pages.dev/CherryPicard-0.1.0-14-sideload.ipa",
+     "localizedDescription": "分拣页改全屏照片形态：照片铺满整个可用区域（完整显示不裁切、黑底连贯），取消卡片堆叠与下一项预览边；顶栏与底部判断按钮改为半透明浮层 + 渐变遮罩；切换动画从 0.3s 放缓为 0.5s 弹簧（减弱动态效果时直接切换）。构建号 14。"
     }
    ],
    "headerURL": "https://carwithin-source.pages.dev/icon-512.png"
