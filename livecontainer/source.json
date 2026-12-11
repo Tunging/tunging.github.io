@@ -19,10 +19,18 @@
       "category": "photography",
       "size": 2930953,
       "version": "0.1.0.16",
-      "versionDate": "2026-12-06T14:30:00Z",
-      "versionDescription": "视频分拣（左滑删/右滑收/上下切，单播放器解码）；照片压缩（单张显式触发，替换原图）；池子里的视频显示海报帧+时长并可播放；分拣页全屏铺满、双击放大2.5x、倾斜入池动画；修复分拣页滑动被吞的问题。",
+      "versionDate": "2026-12-11T08:00:00Z",
+      "versionDescription": "分拣页左右滑改成以照片底边中心为支点的圆弧摆动（12°）；去掉照片背后的彩色占位块，改成中性占位。",
       "downloadURL": "https://carwithin-source.pages.dev/CherryPicard-0.1.0-16-sideload.ipa",
       "versions": [
+        {
+          "version": "0.1.0.16",
+          "buildVersion": "16",
+          "date": "2026-12-11T08:00:00Z",
+          "size": 2930953,
+          "downloadURL": "https://carwithin-source.pages.dev/CherryPicard-0.1.0-16-sideload.ipa",
+          "localizedDescription": "分拣页左右滑改成以照片底边中心为支点的圆弧摆动（12°）；去掉照片背后的彩色占位块，改成中性占位。 构建号 16。"
+        },
         {
           "version": "0.1.0.15",
           "buildVersion": "15",
