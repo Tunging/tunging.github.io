@@ -17,12 +17,20 @@
       "iconURL": "https://carwithin-source.pages.dev/icon-512.png",
       "tintColor": "#1B7F3B",
       "category": "photography",
-      "size": 2933260,
-      "version": "0.1.0.17",
-      "versionDate": "2026-12-11T09:20:09Z",
-      "versionDescription": "分拣圆弧改纯旋转：去掉旋转+线性位移叠加，跟手 11.7° 按 asin(ref/r) 推导，飞出 28°；修复飞出动画卡顿：弹簧 response 0.35→0.26；消除留白：飞出时下一张交叉滑入并渐显",
-      "downloadURL": "https://carwithin-source.pages.dev/CherryPicard-0.1.0.17-sideload.ipa",
+      "size": 2936061,
+      "version": "0.1.0.18",
+      "versionDate": "2026-12-11T10:27:12Z",
+      "versionDescription": "划走的牌交叉渐隐：离场 1→0.35、入场 0.55→1.0，与旋转共用同一时钟；池子计数改缓存，消除飞出期间每帧 fetch 全部判断记录",
+      "downloadURL": "https://carwithin-source.pages.dev/CherryPicard-0.1.0.18-sideload.ipa",
       "versions": [
+        {
+          "version": "0.1.0.18",
+          "buildVersion": "18",
+          "date": "2026-12-11T10:27:12Z",
+          "size": 2936061,
+          "downloadURL": "https://carwithin-source.pages.dev/CherryPicard-0.1.0.18-sideload.ipa",
+          "localizedDescription": "划走的牌交叉渐隐：离场 1→0.35、入场 0.55→1.0，与旋转共用同一时钟；池子计数改缓存，消除飞出期间每帧 fetch 全部判断记录 构建号 18。"
+        },
         {
           "version": "0.1.0.17",
           "buildVersion": "17",
@@ -49,8 +57,8 @@
         }
       ],
       "headerURL": "https://carwithin-source.pages.dev/icon-512.png",
-      "buildVersion": "17",
-      "date": "2026-12-11T09:20:09Z",
+      "buildVersion": "18",
+      "date": "2026-12-11T10:27:12Z",
       "changelog": [
         "分拣页左右滑改成以照片底边中心为支点的圆弧摆动",
         "去掉照片背后的彩色占位块，改成中性占位"
