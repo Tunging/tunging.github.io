@@ -89,6 +89,33 @@
           "localizedDescription": "2026-12-04 21:29 出包（构建号 38）\n· 修自激回环：接管「正在播放」时把 AVRCP 键透传成媒体键，iOS 会把它投回本机自己，于是每 33ms 自己触发自己一次，几十秒后四路并行刷日志，界面卡死、音乐被连点。现在接管期间不再向音乐透传（日志会说明原因），并加了媒体键回环识别和每键每秒 8 条上限\n· 日志面板从逐条重排改成每 0.3 秒合并刷新，高频日志不再拖死主线程\n· 接管期间锁屏、控制中心、车机「正在播放」卡片的标题改为「按键接管中」，不再冒用 App 名\n· 想用 ◀ ▶ ★ 控音乐：点「暂停接管，交还音乐（本次投屏）」，下次投屏自动重新接管"
         }
       ]
+    },
+    {
+      "name": "LocalWave",
+      "bundleIdentifier": "com.olegpustovit.localwave.rust",
+      "developerName": "Cindy Build",
+      "subtitle": "本地音乐库播放器",
+      "localizedDescription": "Rust 重写的本地音乐库播放器：FTS5/BM25 全文搜索、波形显示、离线缓存、队列与播放列表管理，全部在本机运行，音乐不上传。本包为未签名裸 IPA，需由 AltStore / SideStore / LiveContainer 用 Apple ID 重新签名后安装，最低 iOS 18。",
+      "iconURL": "https://carwithin-source.pages.dev/icon-localwave-512.png",
+      "headerURL": "https://carwithin-source.pages.dev/icon-localwave-512.png",
+      "tintColor": "#FF5A3C",
+      "category": "music",
+      "size": 5360787,
+      "version": "0.1.0.1",
+      "buildVersion": "1",
+      "versionDate": "2026-12-16T05:13:34Z",
+      "versionDescription": "首个进入安装源的 Rust 版构建（提交 2ebfc34，TF14）：启动时自动同步服务器并展示来源状态；10,000 曲库性能契约（输入/构建/绘制帧零 Rust 堆分配）；未签名裸包，需 Apple ID 重签，最低 iOS 18。构建号 1。",
+      "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-1-sideload.ipa",
+      "versions": [
+        {
+          "version": "0.1.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-16T05:13:34Z",
+          "size": 5360787,
+          "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-1-sideload.ipa",
+          "localizedDescription": "首个进入安装源的 Rust 版构建（提交 2ebfc34，TF14）：启动时自动同步服务器并展示来源状态；10,000 曲库性能契约（输入/构建/绘制帧零 Rust 堆分配）；未签名裸包，需 Apple ID 重签，最低 iOS 18。构建号 1。"
+        }
+      ]
     }
   ],
   "news": []
