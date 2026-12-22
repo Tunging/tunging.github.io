@@ -74,19 +74,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-carwithin-512.png",
    "tintColor": "#0A84FF",
    "category": "utilities",
-   "size": 4511671,
-   "version": "1.0.9.39",
-   "versionDate": "2026-12-22T08:59:00Z",
-   "versionDescription": "2026-12-22 16:59 出包（构建号 39）\n· 修「车把按键按了没反应、日志没变化」：构建 38 加的回环抑制会把 0.8 秒内 App 自己发过的媒体键之后的真按键静默吞掉，不写日志也不派发绑定。现在只统计回响、绝不拦截，每个 AVRCP 事件都会进日志和绑定层\n· 构建 38 的其他修复保留：接管期间不向音乐透传（避免自激回环刷屏）、日志面板合并刷新、播放器卡片显示「按键接管中」",
-   "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-39-sideload.ipa",
+   "size": 4514733,
+   "version": "1.0.9.40",
+   "versionDate": "2026-12-22T09:25:00Z",
+   "versionDescription": "2026-12-22 17:25 出包（构建号 40）\n· 新增「按键抓包 → Now Playing 投递诊断」：实机确认系统播放栏显示的是谁、Bundle ID / 进程名是否被 LiveContainer 改写、媒体键 target 是否还挂着、音频会话类别与路由。带「刷新诊断」按钮，按完车把键没反应先看这里\n· 保留构建 39 的修复：AVRCP 事件只统计回响、绝不静默吞掉；构建 38 的接管期间不透传 / 日志合并刷新 / 播放器显示「按键接管中」",
+   "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-40-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.9.39",
-     "buildVersion": "39",
-     "date": "2026-12-22T08:59:00Z",
-     "size": 4511671,
-     "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-39-sideload.ipa",
-     "localizedDescription": "2026-12-22 16:59 出包（构建号 39）\n· 修「车把按键按了没反应、日志没变化」：构建 38 加的回环抑制会把 0.8 秒内 App 自己发过的媒体键之后的真按键静默吞掉，不写日志也不派发绑定。现在只统计回响、绝不拦截，每个 AVRCP 事件都会进日志和绑定层\n· 构建 38 的其他修复保留：接管期间不向音乐透传（避免自激回环刷屏）、日志面板合并刷新、播放器卡片显示「按键接管中」"
+     "version": "1.0.9.40",
+     "buildVersion": "40",
+     "date": "2026-12-22T09:25:00Z",
+     "size": 4514733,
+     "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-40-sideload.ipa",
+     "localizedDescription": "2026-12-22 17:25 出包（构建号 40）\n· 新增「按键抓包 → Now Playing 投递诊断」：实机确认系统播放栏显示的是谁、Bundle ID / 进程名是否被 LiveContainer 改写、媒体键 target 是否还挂着、音频会话类别与路由。带「刷新诊断」按钮，按完车把键没反应先看这里\n· 保留构建 39 的修复：AVRCP 事件只统计回响、绝不静默吞掉；构建 38 的接管期间不透传 / 日志合并刷新 / 播放器显示「按键接管中」"
     }
    ]
   },
