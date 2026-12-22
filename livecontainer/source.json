@@ -74,19 +74,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-carwithin-512.png",
    "tintColor": "#0A84FF",
    "category": "utilities",
-   "size": 4508003,
-   "version": "1.0.9.38",
-   "versionDate": "2026-12-04T13:29:00Z",
-   "versionDescription": "2026-12-04 21:29 出包（构建号 38）\n· 修自激回环：接管「正在播放」时把 AVRCP 键透传成媒体键，iOS 会把它投回本机自己，于是每 33ms 自己触发自己一次，几十秒后四路并行刷日志，界面卡死、音乐被连点。现在接管期间不再向音乐透传（日志会说明原因），并加了媒体键回环识别和每键每秒 8 条上限\n· 日志面板从逐条重排改成每 0.3 秒合并刷新，高频日志不再拖死主线程\n· 接管期间锁屏、控制中心、车机「正在播放」卡片的标题改为「按键接管中」，不再冒用 App 名\n· 想用 ◀ ▶ ★ 控音乐：点「暂停接管，交还音乐（本次投屏）」，下次投屏自动重新接管",
-   "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-38-sideload.ipa",
+   "size": 4511671,
+   "version": "1.0.9.39",
+   "versionDate": "2026-12-22T08:59:00Z",
+   "versionDescription": "2026-12-22 16:59 出包（构建号 39）\n· 修「车把按键按了没反应、日志没变化」：构建 38 加的回环抑制会把 0.8 秒内 App 自己发过的媒体键之后的真按键静默吞掉，不写日志也不派发绑定。现在只统计回响、绝不拦截，每个 AVRCP 事件都会进日志和绑定层\n· 构建 38 的其他修复保留：接管期间不向音乐透传（避免自激回环刷屏）、日志面板合并刷新、播放器卡片显示「按键接管中」",
+   "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-39-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.9.38",
-     "buildVersion": "38",
-     "date": "2026-12-04T13:29:00Z",
-     "size": 4508003,
-     "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-38-sideload.ipa",
-     "localizedDescription": "2026-12-04 21:29 出包（构建号 38）\n· 修自激回环：接管「正在播放」时把 AVRCP 键透传成媒体键，iOS 会把它投回本机自己，于是每 33ms 自己触发自己一次，几十秒后四路并行刷日志，界面卡死、音乐被连点。现在接管期间不再向音乐透传（日志会说明原因），并加了媒体键回环识别和每键每秒 8 条上限\n· 日志面板从逐条重排改成每 0.3 秒合并刷新，高频日志不再拖死主线程\n· 接管期间锁屏、控制中心、车机「正在播放」卡片的标题改为「按键接管中」，不再冒用 App 名\n· 想用 ◀ ▶ ★ 控音乐：点「暂停接管，交还音乐（本次投屏）」，下次投屏自动重新接管"
+     "version": "1.0.9.39",
+     "buildVersion": "39",
+     "date": "2026-12-22T08:59:00Z",
+     "size": 4511671,
+     "downloadURL": "https://carwithin-source.pages.dev/CarWithin-1.0.9-39-sideload.ipa",
+     "localizedDescription": "2026-12-22 16:59 出包（构建号 39）\n· 修「车把按键按了没反应、日志没变化」：构建 38 加的回环抑制会把 0.8 秒内 App 自己发过的媒体键之后的真按键静默吞掉，不写日志也不派发绑定。现在只统计回响、绝不拦截，每个 AVRCP 事件都会进日志和绑定层\n· 构建 38 的其他修复保留：接管期间不向音乐透传（避免自激回环刷屏）、日志面板合并刷新、播放器卡片显示「按键接管中」"
     }
    ]
   },
