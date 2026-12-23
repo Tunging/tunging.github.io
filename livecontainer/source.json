@@ -100,13 +100,21 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-localwave-512.png",
    "tintColor": "#FF5A3C",
    "category": "music",
-   "size": 5366974,
-   "version": "0.1.0.3",
-   "buildVersion": "3",
-   "versionDate": "2026-12-23T07:47:01Z",
-   "versionDescription": "修复 build 2 后台补读未触发的问题：FilesWorker 启动与空闲等待现在会正确唤醒补读。本地文件夹/FileProvider 导入的歌名会自动从元数据回填，启动后保持前台数分钟即可逐批恢复。",
-   "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-3-sideload.ipa",
+   "size": 5370677,
+   "version": "0.1.0.4",
+   "buildVersion": "4",
+   "versionDate": "2026-12-23T08:18:00Z",
+   "versionDescription": "修复：后台补读现在优先使用已下载的本地缓存副本读取标签，无需再读云端原路径；剩余未解析的歌名会在启动后几分钟内自动补全。",
+   "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-4-sideload.ipa",
    "versions": [
+    {
+     "version": "0.1.0.4",
+     "buildVersion": "4",
+     "date": "2026-12-23T08:18:00Z",
+     "size": 5370677,
+     "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-4-sideload.ipa",
+     "localizedDescription": "修复：后台补读现在优先使用已下载的本地缓存副本读取标签，无需再读云端原路径；剩余未解析的歌名会在启动后几分钟内自动补全。"
+    },
     {
      "version": "0.1.0.3",
      "buildVersion": "3",
