@@ -144,19 +144,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
    "tintColor": "#1B7F3B",
    "category": "utilities",
-   "version": "1.0.0.7",
-   "versionDate": "2026-12-23T13:40:29Z",
-   "versionDescription": "修复参数联动回归：改为最近编辑的两个字段为锚点、第三个永远自动推导（加油量/机显单价/机显金额任意两个算出第三个），编辑已有记录也联动；油费未手改时跟随金额，编辑旧记录的优惠实付保留。 构建号 7。",
-   "size": 454350,
-   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-7-sideload.ipa",
+   "version": "1.0.0.8",
+   "versionDate": "2026-12-23T13:53:25Z",
+   "versionDescription": "修正参数联动规则：油价确定时，输入金额→按单价反推加油量、输入加油量→按单价算出金额，单价保持当前油价；仅当金额和油量都手填时才更新单价=金额÷油量；手动改单价/切油号后以新单价为准重算。 构建号 8。",
+   "size": 451212,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-8-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.0.7",
-     "buildVersion": "7",
-     "date": "2026-12-23T13:40:29Z",
-     "size": 454350,
-     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-7-sideload.ipa",
-     "localizedDescription": "修复参数联动回归：改为最近编辑的两个字段为锚点、第三个永远自动推导（加油量/机显单价/机显金额任意两个算出第三个），编辑已有记录也联动；油费未手改时跟随金额，编辑旧记录的优惠实付保留。 构建号 7。"
+     "version": "1.0.0.8",
+     "buildVersion": "8",
+     "date": "2026-12-23T13:53:25Z",
+     "size": 451212,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-8-sideload.ipa",
+     "localizedDescription": "修正参数联动规则：油价确定时，输入金额→按单价反推加油量、输入加油量→按单价算出金额，单价保持当前油价；仅当金额和油量都手填时才更新单价=金额÷油量；手动改单价/切油号后以新单价为准重算。 构建号 8。"
     }
    ]
   }
