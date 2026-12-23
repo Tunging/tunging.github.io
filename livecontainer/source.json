@@ -100,13 +100,21 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-localwave-512.png",
    "tintColor": "#FF5A3C",
    "category": "music",
-   "size": 5370677,
-   "version": "0.1.0.4",
-   "buildVersion": "4",
-   "versionDate": "2026-12-23T08:18:00Z",
-   "versionDescription": "修复：后台补读现在优先使用已下载的本地缓存副本读取标签，无需再读云端原路径；剩余未解析的歌名会在启动后几分钟内自动补全。",
-   "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-4-sideload.ipa",
+   "size": 5394302,
+   "version": "0.1.0.5",
+   "buildVersion": "5",
+   "versionDate": "2026-12-23T12:21:43Z",
+   "versionDescription": "新增：批量写回歌信息到源文件。多选 ≥2 首或整库入口 → 先预览将要改动的歌与字段、确认后才写；只写文件标签与曲库不一致的歌，写全部 7 个字段（歌名/艺术家/专辑/专辑艺术家/年份/曲号/碟号）。使用 AVFoundation 透传导出+原子替换，失败不动原文件；写后同步文件哈希与大小。",
+   "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-5-sideload.ipa",
    "versions": [
+    {
+     "version": "0.1.0.5",
+     "buildVersion": "5",
+     "date": "2026-12-23T12:21:43Z",
+     "size": 5394302,
+     "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-5-sideload.ipa",
+     "localizedDescription": "新增：批量写回歌信息到源文件。多选 ≥2 首或整库入口 → 先预览将要改动的歌与字段、确认后才写；只写文件标签与曲库不一致的歌，写全部 7 个字段（歌名/艺术家/专辑/专辑艺术家/年份/曲号/碟号）。使用 AVFoundation 透传导出+原子替换，失败不动原文件；写后同步文件哈希与大小。"
+    },
     {
      "version": "0.1.0.4",
      "buildVersion": "4",
@@ -123,7 +131,8 @@
      "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-3-sideload.ipa",
      "localizedDescription": "修复 build 2 后台补读未触发的问题：FilesWorker 启动与空闲等待现在会正确唤醒补读。本地文件夹/FileProvider 导入的歌名会自动从元数据回填，启动后保持前台数分钟即可逐批恢复。"
     }
-   ]
+   ],
+   "date": "2026-12-23T12:21:43Z"
   },
   {
    "name": "油耗手记",
