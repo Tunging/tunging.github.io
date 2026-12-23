@@ -159,6 +159,34 @@
      "localizedDescription": "macOS 大屏重设计：左侧栏（车辆列表/导航/备份状态/记一笔）+ 宽屏工作区（记录页原生可排序样式表格+6 卡统计，统计页双栏看板含趋势图与月油费柱图，提醒页双栏顶部对齐，设置页限宽居中），默认窗口 1360x860；iOS 保持原布局。 构建号 10。"
     }
    ]
+  },
+  {
+   "name": "LocalMusic",
+   "bundleIdentifier": "com.localmusic.app",
+   "developerName": "Cindy Build",
+   "subtitle": "SwiftUI 本地音乐库播放器",
+   "localizedDescription": "首个版本：SwiftUI 本地音乐播放器。支持本地文件夹与音频文件导入、FLAC/M4A/MP3 标签与内嵌封面解析、曲库歌曲/专辑/艺术家浏览、Find 令牌搜索、播放列表与收藏、AVPlayer 播放及真实音频波形拖动 seek、队列（重复/随机/另存为播放列表）、锁屏与远程控制、元数据编辑、设置（外观/信号色/减少动态/离线空间）、OpenSubsonic 服务器源同步与流式播放、命令面板 ⌘K 与快捷键帮助。 本包为未签名裸 IPA，需由 AltStore / SideStore / LiveContainer 用 Apple ID 重新签名后安装，最低 iOS 18。",
+   "iconURL": "https://carwithin-source.pages.dev/icon-localmusic-512.png",
+   "headerURL": "https://carwithin-source.pages.dev/icon-localmusic-512.png",
+   "tintColor": "#2B4CFF",
+   "category": "music",
+   "size": 3657510,
+   "version": "1.0.0.1",
+   "buildVersion": "1",
+   "versionDate": "2026-12-23T17:04:15Z",
+   "versionDescription": "首个版本：SwiftUI 本地音乐播放器。支持本地文件夹与音频文件导入、FLAC/M4A/MP3 标签与内嵌封面解析、曲库歌曲/专辑/艺术家浏览、Find 令牌搜索、播放列表与收藏、AVPlayer 播放及真实音频波形拖动 seek、队列（重复/随机/另存为播放列表）、锁屏与远程控制、元数据编辑、设置（外观/信号色/减少动态/离线空间）、OpenSubsonic 服务器源同步与流式播放、命令面板 ⌘K 与快捷键帮助。",
+   "date": "2026-12-23T17:02:58Z",
+   "downloadURL": "https://carwithin-source.pages.dev/LocalMusic-1.0.0-1-sideload.ipa",
+   "versions": [
+    {
+     "version": "1.0.0.1",
+     "buildVersion": "1",
+     "date": "2026-12-23T17:04:15Z",
+     "size": 3657510,
+     "downloadURL": "https://carwithin-source.pages.dev/LocalMusic-1.0.0-1-sideload.ipa",
+     "localizedDescription": "首个版本：SwiftUI 本地音乐播放器。支持本地文件夹与音频文件导入、FLAC/M4A/MP3 标签与内嵌封面解析、曲库歌曲/专辑/艺术家浏览、Find 令牌搜索、播放列表与收藏、AVPlayer 播放及真实音频波形拖动 seek、队列（重复/随机/另存为播放列表）、锁屏与远程控制、元数据编辑、设置（外观/信号色/减少动态/离线空间）、OpenSubsonic 服务器源同步与流式播放、命令面板 ⌘K 与快捷键帮助。"
+    }
+   ]
   }
  ],
  "news": []
