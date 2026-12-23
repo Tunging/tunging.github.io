@@ -144,19 +144,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
    "tintColor": "#1B7F3B",
    "category": "utilities",
-   "version": "1.0.0.6",
-   "versionDate": "2026-12-23T12:20:46Z",
-   "versionDescription": "左下角「+」加大到 44x44 触达区，更好点；记一笔表单改为紧凑两列网格布局，日期时间、里程、单价、加油量、金额、油费、油号、加满/亮灯/漏记、加油站、备注在一屏内展示完。 构建号 6。",
-   "size": 449007,
-   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-6-sideload.ipa",
+   "version": "1.0.0.7",
+   "versionDate": "2026-12-23T13:40:29Z",
+   "versionDescription": "修复参数联动回归：改为最近编辑的两个字段为锚点、第三个永远自动推导（加油量/机显单价/机显金额任意两个算出第三个），编辑已有记录也联动；油费未手改时跟随金额，编辑旧记录的优惠实付保留。 构建号 7。",
+   "size": 454350,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-7-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.0.6",
-     "buildVersion": "6",
-     "date": "2026-12-23T12:20:46Z",
-     "size": 449007,
-     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-6-sideload.ipa",
-     "localizedDescription": "左下角「+」加大到 44x44 触达区，更好点；记一笔表单改为紧凑两列网格布局，日期时间、里程、单价、加油量、金额、油费、油号、加满/亮灯/漏记、加油站、备注在一屏内展示完。 构建号 6。"
+     "version": "1.0.0.7",
+     "buildVersion": "7",
+     "date": "2026-12-23T13:40:29Z",
+     "size": 454350,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-7-sideload.ipa",
+     "localizedDescription": "修复参数联动回归：改为最近编辑的两个字段为锚点、第三个永远自动推导（加油量/机显单价/机显金额任意两个算出第三个），编辑已有记录也联动；油费未手改时跟随金额，编辑旧记录的优惠实付保留。 构建号 7。"
     }
    ]
   }
