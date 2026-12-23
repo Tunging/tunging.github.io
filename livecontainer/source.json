@@ -135,19 +135,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
    "tintColor": "#1B7F3B",
    "category": "utilities",
-   "version": "1.0.0.1",
-   "versionDate": "2026-12-23T09:10:09Z",
-   "versionDescription": "油耗手记 v1.0.0（构建号 1）：SwiftUI 记油耗，13 列与小熊油耗口径逐行一致，自动算每段油耗/每公里成本；多车、亮灯与保养提醒；iCloud Drive 自动备份并多设备合并；支持导入小熊油耗 Excel/CSV。 构建号 1。",
-   "size": 361083,
-   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-1-sideload.ipa",
+   "version": "1.0.0.2",
+   "versionDate": "2026-12-23T09:57:23Z",
+   "versionDescription": "修复 iPhone 自适应：四页签与记一笔表单改为响应式布局（去掉固定最小宽度、双栏在窄屏自动单列、表单行用 LabeledContent、按钮自适应换行），车辆切换与记一笔按钮在 iPhone 上可用；长按记录可删除。 构建号 2。",
+   "size": 375905,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-2-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.0.1",
-     "buildVersion": "1",
-     "date": "2026-12-23T09:10:09Z",
-     "size": 361083,
-     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-1-sideload.ipa",
-     "localizedDescription": "油耗手记 v1.0.0（构建号 1）：SwiftUI 记油耗，13 列与小熊油耗口径逐行一致，自动算每段油耗/每公里成本；多车、亮灯与保养提醒；iCloud Drive 自动备份并多设备合并；支持导入小熊油耗 Excel/CSV。 构建号 1。"
+     "version": "1.0.0.2",
+     "buildVersion": "2",
+     "date": "2026-12-23T09:57:23Z",
+     "size": 375905,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-2-sideload.ipa",
+     "localizedDescription": "修复 iPhone 自适应：四页签与记一笔表单改为响应式布局（去掉固定最小宽度、双栏在窄屏自动单列、表单行用 LabeledContent、按钮自适应换行），车辆切换与记一笔按钮在 iPhone 上可用；长按记录可删除。 构建号 2。"
     }
    ]
   }
