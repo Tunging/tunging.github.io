@@ -100,20 +100,20 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-localwave-512.png",
    "tintColor": "#FF5A3C",
    "category": "music",
-   "size": 5366014,
-   "version": "0.1.0.2",
-   "buildVersion": "2",
-   "versionDate": "2026-12-16T10:11:53Z",
-   "versionDescription": "修复：本地文件夹导入的歌曲显示文件名的问题。新增后台补标签服务，对云端/FileProvider 占位歌曲自动读取元数据歌名（每批 25 首、60 秒一轮、不打断播放）；需重启或回到前台后等待数轮补读完成。",
-   "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-2-sideload.ipa",
+   "size": 5366974,
+   "version": "0.1.0.3",
+   "buildVersion": "3",
+   "versionDate": "2026-12-23T07:47:01Z",
+   "versionDescription": "修复 build 2 后台补读未触发的问题：FilesWorker 启动与空闲等待现在会正确唤醒补读。本地文件夹/FileProvider 导入的歌名会自动从元数据回填，启动后保持前台数分钟即可逐批恢复。",
+   "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-3-sideload.ipa",
    "versions": [
     {
-     "version": "0.1.0.2",
-     "buildVersion": "2",
-     "date": "2026-12-16T10:11:53Z",
-     "size": 5366014,
-     "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-2-sideload.ipa",
-     "localizedDescription": "修复：本地文件夹导入的歌曲显示文件名的问题。新增后台补标签服务，对云端/FileProvider 占位歌曲自动读取元数据歌名（每批 25 首、60 秒一轮、不打断播放）；需重启或回到前台后等待数轮补读完成。"
+     "version": "0.1.0.3",
+     "buildVersion": "3",
+     "date": "2026-12-23T07:47:01Z",
+     "size": 5366974,
+     "downloadURL": "https://carwithin-source.pages.dev/LocalWave-0.1.0-3-sideload.ipa",
+     "localizedDescription": "修复 build 2 后台补读未触发的问题：FilesWorker 启动与空闲等待现在会正确唤醒补读。本地文件夹/FileProvider 导入的歌名会自动从元数据回填，启动后保持前台数分钟即可逐批恢复。"
     }
    ]
   }
