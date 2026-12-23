@@ -135,19 +135,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
    "tintColor": "#1B7F3B",
    "category": "utilities",
-   "version": "1.0.0.3",
-   "versionDate": "2026-12-23T11:16:12Z",
-   "versionDescription": "新增：支持电动汽车与电动自行车（充电量/电耗/电费/低电量文案自适应）；动态拉取当前油价并缓存；机显金额与加油量双向联动；油号下拉选择；车辆切换与记一笔改为左下角悬浮控件，标题可点切换；记录可切换主显示油费/油耗；首启不再内置示例数据，空状态引导导入。 构建号 3。",
-   "size": 420408,
-   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-3-sideload.ipa",
+   "version": "1.0.0.4",
+   "versionDate": "2026-12-23T11:49:58Z",
+   "versionDescription": "油价接入国内油价查询 API（tinyaii，Bearer 密钥），支持按省份拉取并缓存，设置页可刷新/选择省份/自动定位；支持混动车型油/电双统计（列表与统计可切换油/电）；电动汽车/电动自行车按电耗（kWh/100km）与电费统计；电价手动填写。 构建号 4。",
+   "size": 442922,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-4-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.0.3",
-     "buildVersion": "3",
-     "date": "2026-12-23T11:16:12Z",
-     "size": 420408,
-     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-3-sideload.ipa",
-     "localizedDescription": "新增：支持电动汽车与电动自行车（充电量/电耗/电费/低电量文案自适应）；动态拉取当前油价并缓存；机显金额与加油量双向联动；油号下拉选择；车辆切换与记一笔改为左下角悬浮控件，标题可点切换；记录可切换主显示油费/油耗；首启不再内置示例数据，空状态引导导入。 构建号 3。"
+     "version": "1.0.0.4",
+     "buildVersion": "4",
+     "date": "2026-12-23T11:49:58Z",
+     "size": 442922,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-4-sideload.ipa",
+     "localizedDescription": "油价接入国内油价查询 API（tinyaii，Bearer 密钥），支持按省份拉取并缓存，设置页可刷新/选择省份/自动定位；支持混动车型油/电双统计（列表与统计可切换油/电）；电动汽车/电动自行车按电耗（kWh/100km）与电费统计；电价手动填写。 构建号 4。"
     }
    ]
   }
