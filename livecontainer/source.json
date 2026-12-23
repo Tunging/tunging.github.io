@@ -124,6 +124,32 @@
      "localizedDescription": "修复 build 2 后台补读未触发的问题：FilesWorker 启动与空闲等待现在会正确唤醒补读。本地文件夹/FileProvider 导入的歌名会自动从元数据回填，启动后保持前台数分钟即可逐批恢复。"
     }
    ]
+  },
+  {
+   "name": "油耗手记",
+   "bundleIdentifier": "com.a1234.fuellog",
+   "developerName": "Cindy Build",
+   "subtitle": "记油耗 · 多车 · 提醒 · iCloud 备份",
+   "localizedDescription": "SwiftUI 记油耗工具：数据沿用小熊油耗 13 列口径，自动算每段油耗、每公里成本；支持多车、亮灯与保养提醒；iCloud Drive 自动备份；可导入小熊油耗 Excel/CSV。本包为未签名裸 IPA，需由 LiveContainer/AltStore 用 Apple ID 重新签名后安装，最低 iOS 17。",
+   "iconURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
+   "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
+   "tintColor": "#1B7F3B",
+   "category": "utilities",
+   "version": "1.0.0.1",
+   "versionDate": "2026-12-23T09:10:09Z",
+   "versionDescription": "油耗手记 v1.0.0（构建号 1）：SwiftUI 记油耗，13 列与小熊油耗口径逐行一致，自动算每段油耗/每公里成本；多车、亮灯与保养提醒；iCloud Drive 自动备份并多设备合并；支持导入小熊油耗 Excel/CSV。 构建号 1。",
+   "size": 361083,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-1-sideload.ipa",
+   "versions": [
+    {
+     "version": "1.0.0.1",
+     "buildVersion": "1",
+     "date": "2026-12-23T09:10:09Z",
+     "size": 361083,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-1-sideload.ipa",
+     "localizedDescription": "油耗手记 v1.0.0（构建号 1）：SwiftUI 记油耗，13 列与小熊油耗口径逐行一致，自动算每段油耗/每公里成本；多车、亮灯与保养提醒；iCloud Drive 自动备份并多设备合并；支持导入小熊油耗 Excel/CSV。 构建号 1。"
+    }
+   ]
   }
  ],
  "news": []
