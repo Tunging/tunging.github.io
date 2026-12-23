@@ -135,19 +135,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
    "tintColor": "#1B7F3B",
    "category": "utilities",
-   "version": "1.0.0.4",
-   "versionDate": "2026-12-23T11:49:58Z",
-   "versionDescription": "油价接入国内油价查询 API（tinyaii，Bearer 密钥），支持按省份拉取并缓存，设置页可刷新/选择省份/自动定位；支持混动车型油/电双统计（列表与统计可切换油/电）；电动汽车/电动自行车按电耗（kWh/100km）与电费统计；电价手动填写。 构建号 4。",
-   "size": 442922,
-   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-4-sideload.ipa",
+   "version": "1.0.0.5",
+   "versionDate": "2026-12-23T12:05:08Z",
+   "versionDescription": "编辑器：加油量/机显单价/机显金额任意两个自动算出第三个，油费未手改时随金额；选择油号自动更新为该油号当前油价并重算；新增记录单价预填当前油价。修复提示条不自动消失（约3秒后淡出）；混动电记录低电量提醒文案按实际能源显示。 构建号 5。",
+   "size": 445603,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-5-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.0.4",
-     "buildVersion": "4",
-     "date": "2026-12-23T11:49:58Z",
-     "size": 442922,
-     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-4-sideload.ipa",
-     "localizedDescription": "油价接入国内油价查询 API（tinyaii，Bearer 密钥），支持按省份拉取并缓存，设置页可刷新/选择省份/自动定位；支持混动车型油/电双统计（列表与统计可切换油/电）；电动汽车/电动自行车按电耗（kWh/100km）与电费统计；电价手动填写。 构建号 4。"
+     "version": "1.0.0.5",
+     "buildVersion": "5",
+     "date": "2026-12-23T12:05:08Z",
+     "size": 445603,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-5-sideload.ipa",
+     "localizedDescription": "编辑器：加油量/机显单价/机显金额任意两个自动算出第三个，油费未手改时随金额；选择油号自动更新为该油号当前油价并重算；新增记录单价预填当前油价。修复提示条不自动消失（约3秒后淡出）；混动电记录低电量提醒文案按实际能源显示。 构建号 5。"
     }
    ]
   }
