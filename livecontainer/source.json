@@ -144,19 +144,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
    "tintColor": "#1B7F3B",
    "category": "utilities",
-   "version": "1.0.0.9",
-   "versionDate": "2026-12-23T14:45:26Z",
-   "versionDescription": "记一笔所有输入框（里程/单价/加油量/金额/油费/加油站/备注）改为「点进即全选」，直接输入即整体替换，无需手动删旧值；仍保持油价确定下的金额↔油量联动与一屏布局。 构建号 9。",
-   "size": 456085,
-   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-9-sideload.ipa",
+   "version": "1.0.0.10",
+   "versionDate": "2026-12-23T15:18:01Z",
+   "versionDescription": "macOS 大屏重设计：左侧栏（车辆列表/导航/备份状态/记一笔）+ 宽屏工作区（记录页原生可排序样式表格+6 卡统计，统计页双栏看板含趋势图与月油费柱图，提醒页双栏顶部对齐，设置页限宽居中），默认窗口 1360x860；iOS 保持原布局。 构建号 10。",
+   "size": 455976,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-10-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.0.9",
-     "buildVersion": "9",
-     "date": "2026-12-23T14:45:26Z",
-     "size": 456085,
-     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-9-sideload.ipa",
-     "localizedDescription": "记一笔所有输入框（里程/单价/加油量/金额/油费/加油站/备注）改为「点进即全选」，直接输入即整体替换，无需手动删旧值；仍保持油价确定下的金额↔油量联动与一屏布局。 构建号 9。"
+     "version": "1.0.0.10",
+     "buildVersion": "10",
+     "date": "2026-12-23T15:18:01Z",
+     "size": 455976,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-10-sideload.ipa",
+     "localizedDescription": "macOS 大屏重设计：左侧栏（车辆列表/导航/备份状态/记一笔）+ 宽屏工作区（记录页原生可排序样式表格+6 卡统计，统计页双栏看板含趋势图与月油费柱图，提醒页双栏顶部对齐，设置页限宽居中），默认窗口 1360x860；iOS 保持原布局。 构建号 10。"
     }
    ]
   }
