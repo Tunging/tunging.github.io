@@ -144,19 +144,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
    "tintColor": "#1B7F3B",
    "category": "utilities",
-   "version": "1.0.0.8",
-   "versionDate": "2026-12-23T13:53:25Z",
-   "versionDescription": "修正参数联动规则：油价确定时，输入金额→按单价反推加油量、输入加油量→按单价算出金额，单价保持当前油价；仅当金额和油量都手填时才更新单价=金额÷油量；手动改单价/切油号后以新单价为准重算。 构建号 8。",
-   "size": 451212,
-   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-8-sideload.ipa",
+   "version": "1.0.0.9",
+   "versionDate": "2026-12-23T14:45:26Z",
+   "versionDescription": "记一笔所有输入框（里程/单价/加油量/金额/油费/加油站/备注）改为「点进即全选」，直接输入即整体替换，无需手动删旧值；仍保持油价确定下的金额↔油量联动与一屏布局。 构建号 9。",
+   "size": 456085,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-9-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.0.8",
-     "buildVersion": "8",
-     "date": "2026-12-23T13:53:25Z",
-     "size": 451212,
-     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-8-sideload.ipa",
-     "localizedDescription": "修正参数联动规则：油价确定时，输入金额→按单价反推加油量、输入加油量→按单价算出金额，单价保持当前油价；仅当金额和油量都手填时才更新单价=金额÷油量；手动改单价/切油号后以新单价为准重算。 构建号 8。"
+     "version": "1.0.0.9",
+     "buildVersion": "9",
+     "date": "2026-12-23T14:45:26Z",
+     "size": 456085,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-9-sideload.ipa",
+     "localizedDescription": "记一笔所有输入框（里程/单价/加油量/金额/油费/加油站/备注）改为「点进即全选」，直接输入即整体替换，无需手动删旧值；仍保持油价确定下的金额↔油量联动与一屏布局。 构建号 9。"
     }
    ]
   }
