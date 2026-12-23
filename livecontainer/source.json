@@ -135,19 +135,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
    "tintColor": "#1B7F3B",
    "category": "utilities",
-   "version": "1.0.0.2",
-   "versionDate": "2026-12-23T09:57:23Z",
-   "versionDescription": "修复 iPhone 自适应：四页签与记一笔表单改为响应式布局（去掉固定最小宽度、双栏在窄屏自动单列、表单行用 LabeledContent、按钮自适应换行），车辆切换与记一笔按钮在 iPhone 上可用；长按记录可删除。 构建号 2。",
-   "size": 375905,
-   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-2-sideload.ipa",
+   "version": "1.0.0.3",
+   "versionDate": "2026-12-23T11:16:12Z",
+   "versionDescription": "新增：支持电动汽车与电动自行车（充电量/电耗/电费/低电量文案自适应）；动态拉取当前油价并缓存；机显金额与加油量双向联动；油号下拉选择；车辆切换与记一笔改为左下角悬浮控件，标题可点切换；记录可切换主显示油费/油耗；首启不再内置示例数据，空状态引导导入。 构建号 3。",
+   "size": 420408,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-3-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.0.2",
-     "buildVersion": "2",
-     "date": "2026-12-23T09:57:23Z",
-     "size": 375905,
-     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-2-sideload.ipa",
-     "localizedDescription": "修复 iPhone 自适应：四页签与记一笔表单改为响应式布局（去掉固定最小宽度、双栏在窄屏自动单列、表单行用 LabeledContent、按钮自适应换行），车辆切换与记一笔按钮在 iPhone 上可用；长按记录可删除。 构建号 2。"
+     "version": "1.0.0.3",
+     "buildVersion": "3",
+     "date": "2026-12-23T11:16:12Z",
+     "size": 420408,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-3-sideload.ipa",
+     "localizedDescription": "新增：支持电动汽车与电动自行车（充电量/电耗/电费/低电量文案自适应）；动态拉取当前油价并缓存；机显金额与加油量双向联动；油号下拉选择；车辆切换与记一笔改为左下角悬浮控件，标题可点切换；记录可切换主显示油费/油耗；首启不再内置示例数据，空状态引导导入。 构建号 3。"
     }
    ]
   }
