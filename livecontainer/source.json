@@ -144,19 +144,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
    "tintColor": "#1B7F3B",
    "category": "utilities",
-   "version": "1.0.0.10",
-   "versionDate": "2026-12-23T15:18:01Z",
-   "versionDescription": "macOS 大屏重设计：左侧栏（车辆列表/导航/备份状态/记一笔）+ 宽屏工作区（记录页原生可排序样式表格+6 卡统计，统计页双栏看板含趋势图与月油费柱图，提醒页双栏顶部对齐，设置页限宽居中），默认窗口 1360x860；iOS 保持原布局。 构建号 10。",
-   "size": 455976,
-   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-10-sideload.ipa",
+   "version": "1.0.0.11",
+   "versionDate": "2026-12-29T12:28:52Z",
+   "versionDescription": "修复 iOS 端一直显示「未检测到 iCloud Drive」：iOS 侧载签名没有 iCloud 容器权限，现在可在设置里选择 iCloud 云盘中的「油耗手记」文件夹授权自动备份，选好后每次改动自动写入并与 Mac 同一份备份合并同步。构建号 11。",
+   "size": 672457,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-11-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.0.10",
-     "buildVersion": "10",
-     "date": "2026-12-23T15:18:01Z",
-     "size": 455976,
-     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-10-sideload.ipa",
-     "localizedDescription": "macOS 大屏重设计：左侧栏（车辆列表/导航/备份状态/记一笔）+ 宽屏工作区（记录页原生可排序样式表格+6 卡统计，统计页双栏看板含趋势图与月油费柱图，提醒页双栏顶部对齐，设置页限宽居中），默认窗口 1360x860；iOS 保持原布局。 构建号 10。"
+     "version": "1.0.0.11",
+     "buildVersion": "11",
+     "date": "2026-12-29T12:28:52Z",
+     "size": 672457,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-11-sideload.ipa",
+     "localizedDescription": "修复 iOS 端一直显示「未检测到 iCloud Drive」：iOS 侧载签名没有 iCloud 容器权限，现在可在设置里选择 iCloud 云盘中的「油耗手记」文件夹授权自动备份，选好后每次改动自动写入并与 Mac 同一份备份合并同步。构建号 11。"
     }
    ]
   },
