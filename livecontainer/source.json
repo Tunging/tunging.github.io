@@ -144,19 +144,19 @@
    "headerURL": "https://carwithin-source.pages.dev/icon-fuellog-512.png",
    "tintColor": "#1B7F3B",
    "category": "utilities",
-   "version": "1.0.0.11",
-   "versionDate": "2026-12-29T12:28:52Z",
-   "versionDescription": "修复 iOS 端一直显示「未检测到 iCloud Drive」：iOS 侧载签名没有 iCloud 容器权限，现在可在设置里选择 iCloud 云盘中的「油耗手记」文件夹授权自动备份，选好后每次改动自动写入并与 Mac 同一份备份合并同步。构建号 11。",
-   "size": 672457,
-   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-11-sideload.ipa",
+   "version": "1.0.0.12",
+   "versionDate": "2026-12-29T12:38:52Z",
+   "versionDescription": "修复选择 iCloud 云盘文件夹后点「打开」无反应：改用原生文件夹选择器（document picker delegate）并修正安全作用域文件夹的读写判断。构建号 12。",
+   "size": 672759,
+   "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-12-sideload.ipa",
    "versions": [
     {
-     "version": "1.0.0.11",
-     "buildVersion": "11",
-     "date": "2026-12-29T12:28:52Z",
-     "size": 672457,
-     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-11-sideload.ipa",
-     "localizedDescription": "修复 iOS 端一直显示「未检测到 iCloud Drive」：iOS 侧载签名没有 iCloud 容器权限，现在可在设置里选择 iCloud 云盘中的「油耗手记」文件夹授权自动备份，选好后每次改动自动写入并与 Mac 同一份备份合并同步。构建号 11。"
+     "version": "1.0.0.12",
+     "buildVersion": "12",
+     "date": "2026-12-29T12:38:52Z",
+     "size": 672759,
+     "downloadURL": "https://carwithin-source.pages.dev/FuelLog-1.0.0-12-sideload.ipa",
+     "localizedDescription": "修复选择 iCloud 云盘文件夹后点「打开」无反应：改用原生文件夹选择器（document picker delegate）并修正安全作用域文件夹的读写判断。构建号 12。"
     }
    ]
   },
